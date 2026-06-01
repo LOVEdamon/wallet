@@ -1,7 +1,7 @@
 ﻿var querystring = document.currentScript.src.substring(document.currentScript.src.indexOf("?"));
 var urlParams = new URLSearchParams(querystring);
 $.ajax({
-    url: '/assets/js/custom/commonjs_token.js?' + urlParams,
+    url: 'assets/js/custom/commonjs_token.js?' + urlParams,
     async: false,
     dataType: "script",
     cache: true,

@@ -1313,13 +1313,13 @@ function decodeInput() {
         $.ajaxSetup({
             cache: true
         });
-        //$.getScript("/assets/js/custom/canoe.min.js?v=0.5.2.0", function () {
+        //$.getScript("assets/js/custom/canoe.min.js?v=0.5.2.0", function () {
         //    jQuery('#overlay').fadeOut();
         //    window.parent.document.getElementById('loadingtxframe').style.display = 'none';
         //    decodeinput();
         //});
-        $.getScript("/assets/vendor/ethers.umd.js", function () {
-            $.getScript("/assets/js/custom/web3.min.js?v=0.5.2.2", function () {
+        $.getScript("assets/vendor/ethers.umd.js", function () {
+            $.getScript("assets/js/custom/web3.min8bd9.js?v=0.5.2.3", function () {
                 jQuery('#overlay').fadeOut();
                 window.parent.document.getElementById(target_loadingtxframe).style.display = 'none';
                 var result = decodeinputWeb3();
@@ -1362,8 +1362,8 @@ function decodeInputInternalTab(options) {
         });
 
         var elinputDecode = options && options.inputdecode ? options.inputdecode : "";
-        $.getScript("/assets/vendor/ethers.umd.js", function () {
-            $.getScript("/assets/js/custom/web3.min.js?v=0.5.2.2", function () {
+        $.getScript("assets/vendor/ethers.umd.js", function () {
+            $.getScript("assets/js/custom/web3.min8bd9.js?v=0.5.2.3", function () {
                 var tmpOption_contractABI = options && options.contractABI ? options.contractABI : "{}";
                 if (tmpOption_contractABI != "Contract source code not verified") {
                     options.contractABI = JSON.parse(tmpOption_contractABI);
@@ -1385,7 +1385,7 @@ function funcDecodeOnclick(type, elemid, eventid, topicid) {
         $.ajaxSetup({
             cache: true
         });
-        $.getScript("/assets/js/custom/canoe.min.js?v=0.5.2.0", function () {
+        $.getScript("assets/js/custom/canoe.min.js?v=0.5.2.0", function () {
             jQuery('#overlay').fadeOut();
             window.parent.document.getElementById(target_loadingtxframe).style.display = 'none';
             funcDecodeOnclick(type, elemid, eventid, topicid);

@@ -79,7 +79,7 @@
                     if ($('body').hasClass('dark-mode')) {                      
                         writeCookie("displaymode", "dark");
                         $('#darkModaBtnIcon').toggleClass('fa-moon fa-sun');
-                        $('#logo-header').attr('src', '/assets/svg/logos/logo-etherscan-light.svg?v=0.0.2');
+                        $('#logo-header').attr('src', 'assets/bsc/images/svg/logos/logo-lightb400.svg?v=26.5.3.0');
                         window.mode = 'dark';
                         $("iframe").each(function () {
                             var src = $(this).contents().find('body');
@@ -97,14 +97,14 @@
                             }
                         });
                        
-                        $('#dappBody').css('background-image', 'url("/assets/svg/illustrations/dapp-bg-dark.svg")');
+                        $('#dappBody').css('background-image', 'none');
 
                        
 
                     } else {
                         writeCookie("displaymode", "normal");
                         $('#darkModaBtnIcon').toggleClass('fa-sun fa-moon');
-                        $('#logo-header').attr('src', '/assets/svg/logos/logo-etherscan.svg?v=0.0.2');
+                        $('#logo-header').attr('src', 'assets/bsc/images/svg/logos/logo-darkb400.svg?v=26.5.3.0');
                         window.mode = 'normal';
                         $("iframe").each(function () {
                             var src = $(this).contents().find('body');

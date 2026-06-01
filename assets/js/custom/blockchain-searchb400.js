@@ -274,7 +274,7 @@ function blockChainSearchInit({ id, isMainPanel = true, classResultWrapper, grou
                         symbol: 'WETH',
                         price: '$3,438.80',
                         boost: '3.21k',
-                        img: '../assets/svg/brands/weth.svg',
+                        img: 'assets/svg/brands/weth.svg',
                         link: '/token/0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2'
                     },
                     {
@@ -282,7 +282,7 @@ function blockChainSearchInit({ id, isMainPanel = true, classResultWrapper, grou
                         symbol: 'USDT',
                         price: '$1.00',
                         boost: '2.85k',
-                        img: '../assets/svg/brands/usdt.svg',
+                        img: 'assets/svg/brands/usdt.svg',
                         link: '/token/0xdac17f958d2ee523a2206206994597c13d831ec7'
                     },
                     {
@@ -290,7 +290,7 @@ function blockChainSearchInit({ id, isMainPanel = true, classResultWrapper, grou
                         symbol: 'USDC',
                         price: '$1.00',
                         boost: '1.92k',
-                        img: '../assets/svg/brands/usdc.svg',
+                        img: 'assets/svg/brands/usdc.svg',
                         link: '/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48'
                     }
                 ]);
@@ -460,7 +460,7 @@ function blockChainSearchInit({ id, isMainPanel = true, classResultWrapper, grou
         if (enable_search_history === false) return;
 
         // Fetch trending data from JSON file
-        const trendingData = await fetch('../assets/js/custom/search-trending.json')
+        const trendingData = await fetch('assets/js/custom/search-trending.json')
             .then(response => response.json())
             .catch(() => []);
         
@@ -1146,7 +1146,7 @@ function blockChainSearchInit({ id, isMainPanel = true, classResultWrapper, grou
                     }
                     
                     // Fetch trending data from JSON file
-                    const trendingData = await fetch('../assets/js/custom/search-trending.json')
+                    const trendingData = await fetch('assets/js/custom/search-trending.json')
                         .then(response => response.json())
                         .catch(() => []);
                     const trendingHTML = renderTrendingHTML(trendingData);
